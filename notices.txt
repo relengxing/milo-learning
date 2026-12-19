@@ -320,3 +320,9 @@ https://freesound.org/people/ZJ-Davis/sounds/618900/
 single bark - small to medium dog by haulaway (repeated)
 https://freesound.org/people/haulaway/sounds/630648/
 https://creativecommons.org/publicdomain/zero/1.0/
+Milo bilingual picture books
+
+The six original picture books use illustrations generated with OpenAI image
+generation. Interactive sound effects are synthesized locally. The Mandarin
+narrators use synthetic voices designed with Qwen3-TTS. English narration
+uses Qwen3-TTS for Lily and Kokoro for Ben and Mia.

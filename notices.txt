@@ -326,3 +326,9 @@ The six original picture books use illustrations generated with OpenAI image
 generation. Interactive sound effects are synthesized locally. The Mandarin
 narrators use synthetic voices designed with Qwen3-TTS. English narration
 uses Qwen3-TTS for Lily and Kokoro for Ben and Mia.
+Milo woodland stage
+
+The three animal puppets, articulated movements and procedural music are
+original to Milo. The forest backdrop uses OpenAI image generation.
+Mandarin game prompts use synthetic voices designed with Qwen3-TTS.
+No camera or microphone is used in the woodland stage.

@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Milo 乐园",
+  "short_name": "Milo 乐园",
+  "lang": "zh-CN",
+  "description": "和 Milo 一起玩游戏，探索新知识。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fffaf0",
+  "theme_color": "#80dcff",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

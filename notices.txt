@@ -306,3 +306,17 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Milo story voice
+
+Lily's English and Mandarin lines are original synthetic speech made with
+Qwen3-TTS-12Hz-1.7B-VoiceDesign (Apache-2.0).
+https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign
+
+Animal recordings for the listening lesson were trimmed, level adjusted
+and mixed with speech. Both recordings are CC0 1.0.
+CatMeow_Small.wav by ZJ-Davis
+https://freesound.org/people/ZJ-Davis/sounds/618900/
+single bark - small to medium dog by haulaway (repeated)
+https://freesound.org/people/haulaway/sounds/630648/
+https://creativecommons.org/publicdomain/zero/1.0/

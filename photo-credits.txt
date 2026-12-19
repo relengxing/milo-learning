@@ -1,0 +1,34 @@
+Milo 乐园  ·  动物照片来源
+
+以下照片均来自维基共享资源（Wikimedia Commons）。卡片使用经过裁切、缩放并转换为 WebP 的照片。
+各作品的作者和授权记录见下方来源页。
+
+CC0 1.0 Universal（公众领域贡献声明）
+https://creativecommons.org/publicdomain/zero/1.0/
+
+cat.webp  ·  ksphotofive  ·  CC0 1.0
+https://commons.wikimedia.org/wiki/File:A_seemingly_innocent_kitten_%28Pixabay%29.jpg
+
+dog.webp  ·  Karen Arnold  ·  CC0 1.0
+https://commons.wikimedia.org/wiki/File:Golden-retriever-dog.jpg
+
+rabbit.webp  ·  Eulersidentity  ·  CC0 1.0
+https://commons.wikimedia.org/wiki/File:Agouti_domestic_rabbit.jpg
+
+bird.webp  ·  Estormiz  ·  CC0 1.0
+https://commons.wikimedia.org/wiki/File:Cyanistes_caeruleus_Oulu_20170507_03.jpg
+
+fish.webp  ·  Bruxton  ·  CC0 1.0
+https://commons.wikimedia.org/wiki/File:Ocellaris_clownfish_bright.jpg
+
+duck.webp  ·  Håkon Helberg (@hakonbrakon)  ·  CC0 1.0
+https://commons.wikimedia.org/wiki/File:Mallard_Duck_%28Unsplash%29.jpg
+
+cow.webp  ·  Roshan Patel  ·  CC0 1.0
+https://commons.wikimedia.org/wiki/File:Holstein_Cow_by_Roshan_Patel.jpg
+
+sheep.webp  ·  Sam Carter  ·  CC0 1.0
+https://commons.wikimedia.org/wiki/File:IMG_a_sheep.jpg
+
+horse.webp  ·  Opittman  ·  CC0 1.0
+https://commons.wikimedia.org/wiki/File:Chestnut_Thoroughbred.jpg

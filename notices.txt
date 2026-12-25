@@ -329,8 +329,9 @@ uses Qwen3-TTS for Lily and Kokoro for Ben and Mia.
 
 Milo vehicle stories
 
-The eight vehicle books feature 96 original illustrations generated with
-OpenAI image generation. Their Mandarin and English story voices use
+The fourteen vehicle books feature 168 original illustrations. These and the
+four workshop backgrounds were created with OpenAI image generation.
+The story and workshop voices in Mandarin and English use
 Kokoro-82M v1.0. Interactive vehicle sounds are synthesized on the device.
 
 Milo woodland stage

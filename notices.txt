@@ -331,8 +331,10 @@ Milo vehicle stories
 
 The fourteen vehicle books feature 168 original illustrations. These and the
 four workshop backgrounds were created with OpenAI image generation.
-The story and workshop voices in Mandarin and English use
-Kokoro-82M v1.0. Interactive vehicle sounds are synthesized on the device.
+All 406 Mandarin and English story and question clips were made locally
+with original synthetic voices using Qwen3-TTS-12Hz-1.7B-VoiceDesign
+(Apache-2.0, credited above). The workshop prompts use Kokoro-82M v1.0.
+Interactive vehicle sounds are synthesized on the device.
 
 Milo woodland stage
 

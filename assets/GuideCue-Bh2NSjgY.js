@@ -1,0 +1,1 @@
+import{Vn as e}from"./ui-Ce0BS8CE.js";var t=e(),n=t.createContext(null);function r(e){let r=t.useContext(n);t.useLayoutEffect(()=>{r&&e&&(r.current=e)},[r,e])}export{r as n,n as t};

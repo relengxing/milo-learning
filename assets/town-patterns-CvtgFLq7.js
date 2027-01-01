@@ -1,1 +1,0 @@
-var e=e=>Array.from({length:e},(e,t)=>t);function t(e,t=Math.random){let n=e.slice();for(let e=n.length-1;e>0;e--){let r=Math.floor((e+1)*t());[n[e],n[r]]=[n[r],n[e]]}return n}var n=(e,t=Math.random)=>e[Math.floor(t()*e.length)];export{e as n,t as r,n as t};
